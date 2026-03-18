@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ИИ-БИЗНЕС-РЕВИЗОРРО — Практикум для первых лиц при ВАВТ</title>
+<meta name="description" content="4 недели. 4 выезда на реальные предприятия. ИИ-решения, построенные на ваших глазах. Образовательная программа при ВАВТ Минэкономразвития России.">
+<meta property="og:title" content="ИИ-БИЗНЕС-РЕВИЗОРРО — Практикум для первых лиц">
+<meta property="og:description" content="4 недели. 4 выезда на реальные предприятия. ИИ-решения, построенные на ваших глазах.">
+
+<!-- Google Fonts: Inter + Manrope -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- GSAP + ScrollTrigger -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__logo" aria-label="ИИ-Бизнес-Ревизорро">
+      <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="8" stroke="#20808D" stroke-width="2.5"/>
+        <path d="M11 12h4v16h-4z" fill="#20808D"/>
+        <path d="M17 12h4v16h-4z" fill="#20808D" opacity="0.6"/>
+        <circle cx="28" cy="20" r="5" stroke="#20808D" stroke-width="2.5"/>
+        <path d="M28 17v6" stroke="#20808D" stroke-width="2" stroke-linecap="round"/>
+        <path d="M25.5 20h5" stroke="#20808D" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="nav__brand">ИИ-БР</span>
+    </a>
+    <div class="nav__links">
+      <a href="#format" class="nav__link">Формат</a>
+      <a href="#program" class="nav__link">Программа</a>
+      <a href="#audience" class="nav__link">Для кого</a>
+      <a href="#team" class="nav__link">Команда</a>
+      <a href="#benefits" class="nav__link">Результат</a>
+      <a href="#faq" class="nav__link">FAQ</a>
+    </div>
+    <a href="#apply" class="nav__cta">Подать заявку</a>
+    <button class="nav__burger" aria-label="Меню" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__inner">
+    <a href="#format" class="mobile-menu__link">Формат</a>
+    <a href="#program" class="mobile-menu__link">Программа</a>
+    <a href="#audience" class="mobile-menu__link">Для кого</a>
+    <a href="#team" class="mobile-menu__link">Команда</a>
+    <a href="#benefits" class="mobile-menu__link">Результат</a>
+    <a href="#faq" class="mobile-menu__link">FAQ</a>
+    <a href="#apply" class="mobile-menu__cta">Подать заявку</a>
+  </div>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero__bg">
+    <div class="hero__grid-lines"></div>
+    <div class="hero__glow"></div>
+  </div>
+  <div class="hero__content">
+    <div class="hero__badge anim-fade">При ВАВТ Минэкономразвития России</div>
+
+    <!-- SVG Logo -->
+    <div class="hero__logo anim-fade">
+      <svg viewBox="0 0 960 100" xmlns="http://www.w3.org/2000/svg" class="hero__logo-svg" aria-label="ИИ-БИЗНЕС-РЕВИЗОРРО">
+        <!-- Decorative accent bars -->
+        <rect x="0" y="5" width="5" height="90" fill="#20808D" rx="2"/>
+        <rect x="12" y="5" width="5" height="90" fill="#20808D" opacity="0.5" rx="2"/>
+        <!-- Main text -->
+        <text x="30" y="68" font-family="'Manrope', sans-serif" font-weight="800" font-size="56" fill="#ffffff" letter-spacing="4">
+          ИИ-БИЗНЕС-РЕВИЗОРРО
+        </text>
+        <!-- Underline accent -->
+        <line x1="30" y1="82" x2="280" y2="82" stroke="#20808D" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div class="hero__title-text">ИИ-БИЗНЕС-<br>РЕВИЗОРРО</div>
+    </div>
+
+    <h1 class="sr-only">ИИ-БИЗНЕС-РЕВИЗОРРО</h1>
+
+    <p class="hero__subtitle anim-fade">
+      Практикум для первых лиц. 4&nbsp;недели. 4&nbsp;выезда на&nbsp;реальные предприятия.<br class="hide-mobile">
+      ИИ&#8209;решения, построенные на&nbsp;ваших глазах.
+    </p>
+
+    <div class="hero__meta anim-fade">
+      <div class="hero__meta-item">
+        <span class="hero__meta-value">500 000 ₽</span>
+        <span class="hero__meta-label">стоимость</span>
+      </div>
+      <div class="hero__meta-divider"></div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-value">10–12</span>
+        <span class="hero__meta-label">участников</span>
+      </div>
+      <div class="hero__meta-divider"></div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-value">Старт</span>
+        <span class="hero__meta-label">по мере набора</span>
+      </div>
+    </div>
+
+    <a href="#apply" class="btn btn--primary hero__cta anim-fade">Подать заявку</a>
+  </div>
+
+  <div class="hero__scroll-hint">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- ========== FORMAT ========== -->
+<section class="section format" id="format">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag anim-fade">Уникальный формат</span>
+      <h2 class="section__title anim-fade">Не&nbsp;лекции. Не&nbsp;вебинары.<br><span class="text-accent">Бизнес-ревизорро.</span></h2>
+      <p class="section__desc anim-fade">
+        Каждую субботу&nbsp;&mdash; автобус <strong>СТАРТОБУС</strong> везёт группу на&nbsp;реальное предприятие.
+        Скептик из&nbsp;бизнеса готовит задачи, которые считает нерешаемыми с&nbsp;помощью ИИ.
+        Команда преподавателей <strong>НЕ&nbsp;знает задачи заранее</strong>.
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline anim-fade">
+      <div class="timeline__line"></div>
+      <div class="timeline__item">
+        <div class="timeline__dot"></div>
+        <div class="timeline__time">09:00</div>
+        <div class="timeline__icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#20808D" stroke-width="2"><rect x="4" y="8" width="24" height="16" rx="4"/><circle cx="10" cy="24" r="2"/><circle cx="22" cy="24" r="2"/><path d="M8 8V6a2 2 0 012-2h12a2 2 0 012 2v2"/></svg>
+        </div>
+        <div class="timeline__label">Выезд на&nbsp;СТАРТОБУСЕ</div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot"></div>
+        <div class="timeline__time">10:30</div>
+        <div class="timeline__icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#20808D" stroke-width="2"><path d="M16 4l12 7v10l-12 7L4 21V11z"/><path d="M16 18V4M4 11l12 7 12-7"/></svg>
+        </div>
+        <div class="timeline__label">Аудит предприятия</div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot"></div>
+        <div class="timeline__time">13:00</div>
+        <div class="timeline__icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#20808D" stroke-width="2"><rect x="6" y="6" width="20" height="20" rx="3"/><path d="M6 12h20M12 6v20"/><circle cx="22" cy="22" r="2" fill="#20808D"/></svg>
+        </div>
+        <div class="timeline__label">2-часовой хакатон</div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot"></div>
+        <div class="timeline__time">15:00</div>
+        <div class="timeline__icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#20808D" stroke-width="2"><path d="M8 16l5 5 11-11"/><circle cx="16" cy="16" r="12"/></svg>
+        </div>
+        <div class="timeline__label">Голосование</div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot"></div>
+        <div class="timeline__time">17:00</div>
+        <div class="timeline__icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#20808D" stroke-width="2"><path d="M8 26V14l4-4h8l4 4v12"/><path d="M12 26v-6h8v6"/><path d="M14 14h4"/></svg>
+        </div>
+        <div class="timeline__label">Банкет и&nbsp;нетворкинг</div>
+      </div>
+    </div>
+
+    <!-- Mechanics cards -->
+    <div class="mechanics anim-fade">
+      <div class="mechanic-card">
+        <div class="mechanic-card__icon">⚔️</div>
+        <div class="mechanic-card__text">Группа делится на&nbsp;команды «скептиков» и&nbsp;«энтузиастов»</div>
+      </div>
+      <div class="mechanic-card">
+        <div class="mechanic-card__icon">🎯</div>
+        <div class="mechanic-card__text">2-часовой хакатон: строим ИИ-решения на&nbsp;глазах аудитории</div>
+      </div>
+      <div class="mechanic-card">
+        <div class="mechanic-card__icon">🗳️</div>
+        <div class="mechanic-card__text">Голосование после каждого раунда: убедил&nbsp;ИИ или&nbsp;нет?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROGRAM ========== -->
+<section class="section program" id="program">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag anim-fade">4 недели интенсива</span>
+      <h2 class="section__title anim-fade">Программа по&nbsp;неделям</h2>
+    </div>
+
+    <div class="program__grid">
+      <div class="program-card anim-fade">
+        <div class="program-card__week">Неделя 1</div>
+        <h3 class="program-card__title">Оркестрация ИИ&#8209;сотрудников</h3>
+        <ul class="program-card__list">
+          <li>Как собрать команду ИИ-агентов</li>
+          <li>Персональный ИИ-помощник каждому</li>
+        </ul>
+        <div class="program-card__visit">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 10h14M10 3l7 7-7 7"/></svg>
+          Выезд: торговое/ритейл предприятие
+        </div>
+      </div>
+
+      <div class="program-card anim-fade">
+        <div class="program-card__week">Неделя 2</div>
+        <h3 class="program-card__title">Голосовое управление бизнесом</h3>
+        <ul class="program-card__list">
+          <li>Отчёты голосом за&nbsp;30&nbsp;секунд</li>
+          <li>Интеграция с&nbsp;CRM/ERP/1С</li>
+        </ul>
+        <div class="program-card__visit">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 10h14M10 3l7 7-7 7"/></svg>
+          Выезд: производство/логистика
+        </div>
+      </div>
+
+      <div class="program-card anim-fade">
+        <div class="program-card__week">Неделя 3</div>
+        <h3 class="program-card__title">ИИ в&nbsp;продажах и&nbsp;маркетинге</h3>
+        <ul class="program-card__list">
+          <li>Автоматизация воронки</li>
+          <li>Генерация контента</li>
+        </ul>
+        <div class="program-card__visit">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 10h14M10 3l7 7-7 7"/></svg>
+          Выезд: сервис/маркетинг
+        </div>
+      </div>
+
+      <div class="program-card anim-fade">
+        <div class="program-card__week">Неделя 4</div>
+        <h3 class="program-card__title">Масштабирование</h3>
+        <ul class="program-card__list">
+          <li>Внедрение ИИ в&nbsp;10&nbsp;процессов</li>
+          <li>Безопасность и&nbsp;регуляторика</li>
+        </ul>
+        <div class="program-card__visit">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 10h14M10 3l7 7-7 7"/></svg>
+          Демо-день + финальный банкет
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== AUDIENCE ========== -->
+<section class="section audience" id="audience">
+  <div class="container">
+    <div class="audience__layout">
+      <div class="audience__left anim-fade">
+        <span class="section__tag">Целевая аудитория</span>
+        <h2 class="section__title">Для кого</h2>
+        <div class="audience__list">
+          <div class="audience__item">
+            <span class="audience__icon">👤</span>
+            <span>Собственники бизнеса</span>
+          </div>
+          <div class="audience__item">
+            <span class="audience__icon">🏢</span>
+            <span>CEO, COO, CFO, CMO</span>
+          </div>
+          <div class="audience__item">
+            <span class="audience__icon">🎓</span>
+            <span>Выпускники MBA</span>
+          </div>
+          <div class="audience__item">
+            <span class="audience__icon">⏱️</span>
+            <span>Руководители, уставшие ждать отчёты</span>
+          </div>
+        </div>
+      </div>
+      <div class="audience__right anim-fade">
+        <blockquote class="audience__quote">
+          <p>Вы перестанете ждать отчёты.<br>Вы будете запрашивать их&nbsp;голосом и&nbsp;получать за&nbsp;30&nbsp;секунд.</p>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TEAM ========== -->
+<section class="section team" id="team">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag anim-fade">Эксперты-практики</span>
+      <h2 class="section__title anim-fade">Преподаватели</h2>
+    </div>
+
+    <div class="team__grid">
+      <div class="team-card anim-fade">
+        <div class="team-card__avatar">
+          <div class="team-card__initials">ДЧ</div>
+        </div>
+        <div class="team-card__role">Руководитель программы</div>
+        <h3 class="team-card__name">Денис Чаннов</h3>
+        <p class="team-card__bio">30&nbsp;лет в&nbsp;маркетинге, 350&nbsp;брендов, $250M ARR. Преподаватель РАНХиГС, ВАВТ, МИФИ. Председатель исполкома НТП.</p>
+      </div>
+
+      <div class="team-card anim-fade">
+        <div class="team-card__avatar">
+          <div class="team-card__initials">ВХ</div>
+        </div>
+        <div class="team-card__role">Технический директор</div>
+        <h3 class="team-card__name">Владимир Хаванских</h3>
+        <p class="team-card__bio">Эксперт по&nbsp;ИИ. Ex&#8209;М.Видео, CTO MIL Team. Главный эксперт по&nbsp;ИИ Актион-МЦФЭР. Вице-президент Ассоциации компаний по&nbsp;ИИ.</p>
+      </div>
+
+      <div class="team-card anim-fade">
+        <div class="team-card__avatar">
+          <div class="team-card__initials">НМ</div>
+        </div>
+        <div class="team-card__role">Куратор онлайн-модуля</div>
+        <h3 class="team-card__name">Наталья Макарова</h3>
+        <p class="team-card__bio">Ex&#8209;Siemens (10&nbsp;лет), Microsoft, Ericsson. Руководитель маркетинга Softline Academy. ТОП-100 CMO по&nbsp;версии Коммерсант.</p>
+      </div>
+
+      <div class="team-card anim-fade">
+        <div class="team-card__avatar">
+          <div class="team-card__initials">МБ</div>
+        </div>
+        <div class="team-card__role">Куратор проектов</div>
+        <h3 class="team-card__name">Махач Бижанов</h3>
+        <p class="team-card__bio">Председатель правления НТП. MBA МГУ. BigData MBA. Партнёр акселератора СТАРТОБУС. Проекты до&nbsp;12&nbsp;млрд&nbsp;руб.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BENEFITS ========== -->
+<section class="section benefits" id="benefits">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag anim-fade">Конкретные результаты</span>
+      <h2 class="section__title anim-fade">Что вы получите</h2>
+    </div>
+
+    <div class="benefits__grid">
+      <div class="benefit-card anim-fade">
+        <div class="benefit-card__number">01</div>
+        <h3 class="benefit-card__title">Персональный ИИ&#8209;помощник</h3>
+        <p class="benefit-card__desc">Обученный на&nbsp;ваших задачах и&nbsp;данных вашего бизнеса</p>
+      </div>
+      <div class="benefit-card anim-fade">
+        <div class="benefit-card__number">02</div>
+        <h3 class="benefit-card__title">4&nbsp;реальных кейса</h3>
+        <p class="benefit-card__desc">Видеозаписи хакатонов на&nbsp;реальных предприятиях</p>
+      </div>
+      <div class="benefit-card anim-fade">
+        <div class="benefit-card__number">03</div>
+        <h3 class="benefit-card__title">Удостоверение ВАВТ</h3>
+        <p class="benefit-card__desc">Удостоверение о&nbsp;повышении квалификации государственного образца</p>
+      </div>
+      <div class="benefit-card anim-fade">
+        <div class="benefit-card__number">04</div>
+        <h3 class="benefit-card__title">Закрытое комьюнити</h3>
+        <p class="benefit-card__desc">Сообщество выпускников + ИИ-бот поддержки 24/7</p>
+      </div>
+      <div class="benefit-card benefit-card--guarantee anim-fade">
+        <div class="benefit-card__number">05</div>
+        <h3 class="benefit-card__title">Гарантия результата</h3>
+        <p class="benefit-card__desc">Если не&nbsp;внедрите хотя бы 1&nbsp;ИИ-процесс&nbsp;&mdash; вернём деньги</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section faq" id="faq">
+  <div class="container container--narrow">
+    <div class="section__header">
+      <span class="section__tag anim-fade">Ответы на вопросы</span>
+      <h2 class="section__title anim-fade">FAQ</h2>
+    </div>
+
+    <div class="faq__list">
+      <details class="faq-item anim-fade">
+        <summary class="faq-item__q">
+          <span>Нужны ли технические знания?</span>
+          <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </summary>
+        <div class="faq-item__a">
+          <p>Нет. Программа создана для управленцев, а&nbsp;не&nbsp;для программистов. Вы&nbsp;будете руководить ИИ, а&nbsp;не&nbsp;писать код.</p>
+        </div>
+      </details>
+
+      <details class="faq-item anim-fade">
+        <summary class="faq-item__q">
+          <span>Сколько времени нужно?</span>
+          <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </summary>
+        <div class="faq-item__a">
+          <p>Суббота (целый день)&nbsp;+ 2&nbsp;часа онлайн в&nbsp;будни. Итого ~10&nbsp;часов в&nbsp;неделю на&nbsp;протяжении 4&nbsp;недель.</p>
+        </div>
+      </details>
+
+      <details class="faq-item anim-fade">
+        <summary class="faq-item__q">
+          <span>Что если я скептик?</span>
+          <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </summary>
+        <div class="faq-item__a">
+          <p>Отлично! Подайте заявку как «скептик»&nbsp;&mdash; получите бесплатный ИИ-аудит вашего бизнеса. Мы&nbsp;любим скептиков&nbsp;&mdash; именно они задают самые важные вопросы.</p>
+        </div>
+      </details>
+
+      <details class="faq-item anim-fade">
+        <summary class="faq-item__q">
+          <span>Можно ли оплатить от юрлица?</span>
+          <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </summary>
+        <div class="faq-item__a">
+          <p>Да, оплата от&nbsp;юридического лица возможна. Предоставляем полный пакет документов + налоговый вычет на&nbsp;обучение.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== APPLY ========== -->
+<section class="section apply" id="apply">
+  <div class="container container--narrow">
+    <div class="section__header">
+      <h2 class="section__title anim-fade">Подать заявку</h2>
+      <p class="section__desc anim-fade">Оставьте контакты&nbsp;&mdash; мы&nbsp;свяжемся для обсуждения</p>
+    </div>
+
+    <form class="form anim-fade" onsubmit="return false;">
+      <div class="form__grid">
+        <div class="form__field">
+          <label class="form__label" for="name">Имя</label>
+          <input class="form__input" type="text" id="name" placeholder="Иван Иванов" autocomplete="name">
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="phone">Телефон</label>
+          <input class="form__input" type="tel" id="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="email">Email</label>
+          <input class="form__input" type="email" id="email" placeholder="email@company.ru" autocomplete="email">
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="company">Компания / Должность</label>
+          <input class="form__input" type="text" id="company" placeholder="ООО «Компания», генеральный директор">
+        </div>
+      </div>
+      <div class="form__field form__field--full">
+        <label class="form__label" for="comment">Комментарий</label>
+        <textarea class="form__input form__textarea" id="comment" placeholder="Расскажите о вашем бизнесе и ожиданиях" rows="3"></textarea>
+      </div>
+      <div class="form__actions">
+        <button type="submit" class="btn btn--primary btn--large">Подать заявку как участник</button>
+        <button type="button" class="btn btn--secondary btn--large">Подать заявку как скептик</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__left">
+        <div class="footer__org">При ВАВТ Минэкономразвития России</div>
+        <div class="footer__contact">
+          <a href="mailto:info@ai-revizorro.ru" target="_blank" rel="noopener noreferrer">info@ai-revizorro.ru</a>
+        </div>
+      </div>
+      <div class="footer__right">
+        <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer" class="footer__pplx">
+          Created with Perplexity Computer
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
