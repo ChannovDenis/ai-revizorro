@@ -456,6 +456,21 @@ a { color: inherit; text-decoration: none; }
   .hero__meta { gap: var(--space-4); padding: var(--space-4); }
 }
 
+/* Hero club badge */
+.hero__club-badge {
+  display: inline-block;
+  padding: var(--space-2) var(--space-6);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  color: var(--color-accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--color-accent-glow);
+}
+
 .hero__cta {
   margin-top: var(--space-4);
 }
@@ -876,10 +891,122 @@ a { color: inherit; text-decoration: none; }
   color: var(--color-white);
 }
 
+/* Team card tagline (Top Gear style) */
+.team-card__tagline {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-accent);
+  font-style: italic;
+  line-height: 1.4;
+}
+
 .team-card__bio {
   font-size: var(--text-xs);
   color: var(--color-text-muted);
   line-height: 1.6;
+}
+
+/* Team online expert */
+.team__online-expert {
+  margin-top: var(--space-6);
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-align: center;
+  line-height: 1.6;
+}
+.team__online-expert strong {
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+/* === SELECTION === */
+.selection {
+  background: var(--color-bg);
+}
+
+.selection__steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.selection__step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  min-width: 140px;
+  text-align: center;
+  transition: border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.selection__step:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.selection__step-num {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent));
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  color: var(--color-white);
+}
+
+.selection__step-text {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.4;
+}
+
+.selection__step-detail {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 400;
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}
+
+.selection__step-arrow {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+.selection__step-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 700px) {
+  .selection__steps {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  .selection__step {
+    width: 100%;
+    flex-direction: row;
+    padding: var(--space-4) var(--space-5);
+    text-align: left;
+  }
+  .selection__step-arrow {
+    transform: rotate(90deg);
+  }
 }
 
 /* === BENEFITS === */
@@ -941,6 +1068,125 @@ a { color: inherit; text-decoration: none; }
   background: linear-gradient(135deg, var(--color-surface), var(--color-accent-glow));
 }
 .benefit-card--guarantee .benefit-card__number { opacity: 0.5; }
+
+/* === AI ADVISORS === */
+.ai-advisors {
+  background: linear-gradient(180deg, var(--color-bg) 0%, rgba(32,128,141,0.03) 50%, var(--color-bg) 100%);
+}
+
+.advisors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+@media (max-width: 900px) {
+  .advisors-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+  .advisors-grid { grid-template-columns: 1fr; }
+}
+
+.advisor-card {
+  padding: var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+  position: relative;
+  overflow: hidden;
+}
+.advisor-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: hsl(var(--advisor-hue, 199) 70% 50%);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease-out);
+}
+.advisor-card:hover {
+  border-color: hsl(var(--advisor-hue, 199) 70% 50% / 0.5);
+  box-shadow: 0 8px 30px hsl(var(--advisor-hue, 199) 70% 50% / 0.1);
+  transform: translateY(-2px);
+}
+.advisor-card:hover::before {
+  opacity: 1;
+}
+
+.advisor-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: hsl(var(--advisor-hue, 199) 70% 50% / 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(var(--advisor-hue, 199) 70% 55%);
+  flex-shrink: 0;
+}
+.advisor-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.advisor-card__name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.advisor-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.advisor-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+.advisor-card__tags span {
+  padding: 0.2rem 0.65rem;
+  border-radius: 2rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  background: hsl(var(--advisor-hue, 199) 70% 50% / 0.1);
+  color: hsl(var(--advisor-hue, 199) 70% 65%);
+  border: 1px solid hsl(var(--advisor-hue, 199) 70% 50% / 0.2);
+}
+
+.advisors-note {
+  margin-top: var(--space-8);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+}
+.advisors-note__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.advisors-note p {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+.advisors-note strong {
+  color: var(--color-white);
+  font-weight: 600;
+}
 
 /* === FAQ === */
 .faq {
@@ -1119,3 +1365,108 @@ a { color: inherit; text-decoration: none; }
 .anim-fade:nth-child(3) { transition-delay: 0.16s; }
 .anim-fade:nth-child(4) { transition-delay: 0.24s; }
 .anim-fade:nth-child(5) { transition-delay: 0.32s; }
+
+/* ========== SKEPTIC CTA ========== */
+.skeptic-cta {
+  padding: 4rem 0;
+}
+.skeptic-cta__inner {
+  background: linear-gradient(135deg, rgba(212,168,83,0.08) 0%, rgba(32,128,141,0.06) 100%);
+  border: 1px solid rgba(212,168,83,0.3);
+  border-radius: 1.5rem;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.skeptic-cta__inner::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 50% 50%, rgba(212,168,83,0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+.skeptic-cta__badge {
+  display: inline-block;
+  padding: 0.35rem 1.2rem;
+  border: 1px solid #D4A853;
+  border-radius: 2rem;
+  color: #D4A853;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+.skeptic-cta__title {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 1rem;
+  position: relative;
+}
+.skeptic-cta__text {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  position: relative;
+}
+.skeptic-cta__conditions {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  position: relative;
+}
+.skeptic-cta__condition {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.95rem;
+}
+.skeptic-cta__condition-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(212,168,83,0.2);
+  border: 1px solid #D4A853;
+  color: #D4A853;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+.btn--gold {
+  background: #D4A853;
+  color: #0a0a0f;
+  font-weight: 700;
+  position: relative;
+}
+.btn--gold:hover {
+  background: #e0b963;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(212,168,83,0.3);
+}
+
+@media (max-width: 768px) {
+  .skeptic-cta__inner {
+    padding: 2rem 1.5rem;
+  }
+  .skeptic-cta__conditions {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+}

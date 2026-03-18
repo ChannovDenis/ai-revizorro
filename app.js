@@ -160,6 +160,42 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
+    // Selection steps stagger
+    const selectionSteps = document.querySelectorAll('.selection__step');
+    selectionSteps.forEach((step, i) => {
+      gsap.set(step, { opacity: 0, y: 20 });
+      gsap.to(step, {
+        opacity: 1,
+        y: 0,
+        duration: 0.6,
+        delay: i * 0.15,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.selection__steps',
+          start: 'top 85%',
+          once: true,
+        }
+      });
+    });
+
+    // Selection arrows stagger
+    const selectionArrows = document.querySelectorAll('.selection__step-arrow');
+    selectionArrows.forEach((arrow, i) => {
+      gsap.set(arrow, { opacity: 0, x: -10 });
+      gsap.to(arrow, {
+        opacity: 1,
+        x: 0,
+        duration: 0.4,
+        delay: 0.1 + i * 0.15,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.selection__steps',
+          start: 'top 85%',
+          once: true,
+        }
+      });
+    });
+
     // Benefit cards stagger
     const benefitCards = document.querySelectorAll('.benefit-card');
     benefitCards.forEach((card, i) => {
